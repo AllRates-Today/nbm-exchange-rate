@@ -32,50 +32,50 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-11 by National Bank of Moldova — 40 rates. Updated 2026-12-11.</summary>
+<summary>Table as text: published 2026-12-15 by National Bank of Moldova — 40 rates. Updated 2026-12-15.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | MDL | reference | 5.0601 |
-| ALL | MDL | reference | 0.2256 |
-| AMD | MDL | reference | 0.05176 |
-| AUD | MDL | reference | 12.2441 |
-| AZN | MDL | reference | 10.9276 |
-| BYN | MDL | reference | 6.1458 |
-| CAD | MDL | reference | 12.9887 |
-| CHF | MDL | reference | 21.6412 |
-| CNY | MDL | reference | 2.7854 |
-| CZK | MDL | reference | 0.8253 |
-| DKK | MDL | reference | 2.7011 |
-| EUR | MDL | reference | 20.1876 |
-| GBP | MDL | reference | 24.1965 |
-| GEL | MDL | reference | 7.1773 |
-| HKD | MDL | reference | 2.3732 |
-| HUF | MDL | reference | 0.054928 |
-| ILS | MDL | reference | 5.6642 |
-| INR | MDL | reference | 0.20037 |
-| ISK | MDL | reference | 0.14758 |
-| JPY | MDL | reference | 0.115312 |
-| KGS | MDL | reference | 0.2127 |
-| KRW | MDL | reference | 0.01406 |
-| KWD | MDL | reference | 59.1578 |
-| KZT | MDL | reference | 0.03974 |
-| MKD | MDL | reference | 0.3276 |
-| MYR | MDL | reference | 4.4815 |
-| NOK | MDL | reference | 1.8972 |
-| NZD | MDL | reference | 10.0606 |
-| PLN | MDL | reference | 4.5304 |
-| RON | MDL | reference | 3.7737 |
-| RSD | MDL | reference | 0.17152 |
-| RUB | MDL | reference | 0.2254 |
-| SEK | MDL | reference | 1.7919 |
-| TJS | MDL | reference | 2.0004 |
-| TMT | MDL | reference | 5.3106 |
-| TRY | MDL | reference | 0.3628 |
-| UAH | MDL | reference | 0.4108 |
-| USD | MDL | reference | 18.5855 |
-| UZS | MDL | reference | 0.001529 |
-| XDR | MDL | reference | 24.8586 |
+| AED | MDL | reference | 5.1058 |
+| ALL | MDL | reference | 0.22534 |
+| AMD | MDL | reference | 0.05224 |
+| AUD | MDL | reference | 12.1676 |
+| AZN | MDL | reference | 11.0256 |
+| BYN | MDL | reference | 6.1661 |
+| CAD | MDL | reference | 13.0197 |
+| CHF | MDL | reference | 21.661 |
+| CNY | MDL | reference | 2.8022 |
+| CZK | MDL | reference | 0.8227 |
+| DKK | MDL | reference | 2.698 |
+| EUR | MDL | reference | 20.1681 |
+| GBP | MDL | reference | 24.1401 |
+| GEL | MDL | reference | 7.2438 |
+| HKD | MDL | reference | 2.3943 |
+| HUF | MDL | reference | 0.054718 |
+| ILS | MDL | reference | 5.6611 |
+| INR | MDL | reference | 0.20345 |
+| ISK | MDL | reference | 0.14742 |
+| JPY | MDL | reference | 0.115815 |
+| KGS | MDL | reference | 0.21426 |
+| KRW | MDL | reference | 0.014135 |
+| KWD | MDL | reference | 59.5896 |
+| KZT | MDL | reference | 0.03983 |
+| MKD | MDL | reference | 0.32735 |
+| MYR | MDL | reference | 4.4917 |
+| NOK | MDL | reference | 1.8746 |
+| NZD | MDL | reference | 10.0614 |
+| PLN | MDL | reference | 4.5119 |
+| RON | MDL | reference | 3.7708 |
+| RSD | MDL | reference | 0.171269 |
+| RUB | MDL | reference | 0.2255 |
+| SEK | MDL | reference | 1.7869 |
+| TJS | MDL | reference | 2.0187 |
+| TMT | MDL | reference | 5.3587 |
+| TRY | MDL | reference | 0.3657 |
+| UAH | MDL | reference | 0.4135 |
+| USD | MDL | reference | 18.754 |
+| UZS | MDL | reference | 0.001538 |
+| XDR | MDL | reference | 24.9697 |
 
 </details>
 
